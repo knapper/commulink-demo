@@ -8,7 +8,7 @@ interface LoginProps {
 }
 
 const Login: React.FC<LoginProps> = ({ onLoginSuccess }) => {
-  const [communityId, setCommunityId] = useState('church-st-mary');
+  const [communityId, setCommunityId] = useState('faraway-village');
   const [username, setUsername] = useState('');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
@@ -59,7 +59,7 @@ const Login: React.FC<LoginProps> = ({ onLoginSuccess }) => {
               className="w-full px-4 py-2.5 rounded-lg border border-slate-300 bg-white text-slate-900 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition-all"
             />
             <p className="text-xs text-slate-400 mt-1">
-              Try: <code>church-st-mary</code>, <code>golf-club-elite</code>
+              Try: <code>faraway-village</code>, <code>this-code-works</code>
             </p>
           </div>
 
@@ -101,7 +101,7 @@ const Login: React.FC<LoginProps> = ({ onLoginSuccess }) => {
         </form>
         
         <div className="bg-slate-50 p-4 text-center text-xs text-slate-500">
-          Powered by Multi-Tenant Architecture. Designed by Natanael Almonte
+          This is a demo app. Designed by Natanael Almonte
         </div>
       </div>
     </div>
